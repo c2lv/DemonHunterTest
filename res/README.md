@@ -17,6 +17,7 @@
 - 일리다리  
 - 추방자  
 - 하이랜더  
+- 영혼 파편
 
 ## 모드 적용 방법
 1. StS2 게임이 있는 로컬 폴더(윈도우 기본 경로: `C:\Program Files (x86)\Steam\steamapps\common\Slay the Spire 2`)를 열고, mods/ 폴더가 없다면 생성합니다.
@@ -25,19 +26,24 @@
 4. **(선택)** 기본적으로 MOD가 적용된 세이브 파일은 그렇지 않은 파일과 별도로 저장됩니다. 이를 통합해주는 [UnifiedSavePath](https://www.nexusmods.com/slaythespire2/mods/6)도 mods/ 폴더에 압축 해제하여 사용하기를 권장합니다.
 
 ## 인게임 스크린샷
-![character_choice](screenshot_1.png)
-![card_choice](screenshot_2.png)
-![in_combat](screenshot_3.png)
-![rest](screenshot_4.png)
-![card_library](screenshot_5.png)
-![potions](screenshot_6.png)
-![relics](screenshot_7.png)
+![character_choice](screenshot_8.png)
+![card_choice](screenshot_9.png)
+![in_combat](screenshot_15.png)
+![rest](screenshot_14.png)
+![card_library](screenshot_10.png)
+![potions](screenshot_11.png)
+![relics](screenshot_12.png)
+![merchant](screenshot_13.png)
 
 ## 버그/오류 제보
 아직 부족한 점이 많습니다. pull request 혹은 issue로 부탁드립니다.
 
 ## 지원 언어
-영어, 한국어
+영어, 한국어, 중국어, 러시아어
+
+## 링크
+[Steam Community](https://steamcommunity.com/sharedfiles/filedetails/?id=3751176657)
+[Nexusmods](https://www.nexusmods.com/slaythespire2/mods/853)
 
 ## 기타
 해당 서비스 개발자는 월드 오브 워크래프트, 하스스톤 개발자와 관계가 없습니다.

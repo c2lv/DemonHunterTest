@@ -16,7 +16,7 @@ namespace DemonHunterTestCode.Cards;
 public sealed class StarStudentStelina : DemonHunterTestCard
 {
     public StarStudentStelina()
-        : base(2, CardType.Skill, CardRarity.Rare, TargetType.Self)
+        : base(1, CardType.Skill, CardRarity.Rare, TargetType.Self)
     {
     }
 

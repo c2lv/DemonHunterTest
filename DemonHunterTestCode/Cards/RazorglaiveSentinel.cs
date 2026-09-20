@@ -16,7 +16,7 @@ namespace DemonHunterTestCode.Cards;
 public sealed class RazorglaiveSentinel : DemonHunterTestCard
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [
-        new CardsVar(1)
+        new CardsVar(2)
     ];
 
     public override IEnumerable<CardKeyword> CanonicalKeywords => [

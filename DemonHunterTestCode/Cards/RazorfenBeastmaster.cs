@@ -26,7 +26,7 @@ public sealed class RazorfenBeastmaster : DemonHunterTestCard
     };
 
     public RazorfenBeastmaster()
-        : base(1, CardType.Skill, CardRarity.Common, TargetType.Self)
+        : base(0, CardType.Skill, CardRarity.Common, TargetType.Self)
     {
     }
 
@@ -38,6 +38,6 @@ public sealed class RazorfenBeastmaster : DemonHunterTestCard
 
     protected override void OnUpgrade()
     {
-        base.EnergyCost.UpgradeBy(-1);
+        base.DynamicVars["decrease"].UpgradeValueBy(1m);
     }
 }

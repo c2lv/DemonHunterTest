@@ -26,7 +26,7 @@ public sealed class VilefiendTrainer : DemonHunterTestCard
     };
 
     public VilefiendTrainer()
-        : base(1, CardType.Skill, CardRarity.Common, TargetType.AnyEnemy)
+        : base(0, CardType.Skill, CardRarity.Common, TargetType.AnyEnemy)
     {
     }
 
@@ -38,6 +38,6 @@ public sealed class VilefiendTrainer : DemonHunterTestCard
 
     protected override void OnUpgrade()
     {
-        base.EnergyCost.UpgradeBy(-1);
+        base.DynamicVars["WeakPower"].UpgradeValueBy(1m);
     }
 }

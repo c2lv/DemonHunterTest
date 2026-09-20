@@ -26,7 +26,7 @@ public sealed class Chronikar : DemonHunterTestCard
     };
 
     public Chronikar()
-        : base(1, CardType.Power, CardRarity.Rare, TargetType.Self)
+        : base(3, CardType.Power, CardRarity.Rare, TargetType.Self)
     {
     }
 

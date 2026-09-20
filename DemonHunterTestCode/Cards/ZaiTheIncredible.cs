@@ -12,7 +12,7 @@ namespace DemonHunterTestCode.Cards;
 public sealed class ZaiTheIncredible : DemonHunterTestCard
 {
     public ZaiTheIncredible()
-        : base(3, CardType.Skill, CardRarity.Rare, TargetType.Self)
+        : base(2, CardType.Skill, CardRarity.Rare, TargetType.Self)
     {
     }
 

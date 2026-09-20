@@ -17,7 +17,7 @@ public sealed class BulwarkOfAzzinoth : DemonHunterTestCard
 	protected override IEnumerable<DynamicVar> CanonicalVars => [];
 
 	public BulwarkOfAzzinoth()
-		: base(3, CardType.Power, CardRarity.Rare, TargetType.Self)
+		: base(2, CardType.Power, CardRarity.Rare, TargetType.Self)
 	{
 	}
 

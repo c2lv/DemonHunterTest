@@ -19,12 +19,12 @@ namespace DemonHunterTestCode.Cards;
 [Pool(typeof(DemonHunterTestCardPool))]
 public sealed class GanargGlaivesmith : DemonHunterTestCard
 {
-	public override IEnumerable<CardKeyword> CanonicalKeywords => [DHKeyWords.Outcast];
+	public override IEnumerable<CardKeyword> CanonicalKeywords => [DHKeyWords.Outcast, CardKeyword.Exhaust];
 
 	protected override IEnumerable<DynamicVar> CanonicalVars => [
 		new PowerVar<StrengthPower>(3m),
 	];
-	protected override IEnumerable<IHoverTip> ExtraHoverTips => new List<IHoverTip> { HoverTipFactory.FromPower<StrengthPower>() };
+	protected override IEnumerable<IHoverTip> ExtraHoverTips => new List<IHoverTip> { HoverTipFactory.FromPower<StrengthPower>(), HoverTipFactory.FromKeyword(CardKeyword.Exhaust) };
 
 	public GanargGlaivesmith()
 		: base(1, CardType.Skill, CardRarity.Common, TargetType.Self)

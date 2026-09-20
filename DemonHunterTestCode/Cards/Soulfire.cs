@@ -28,7 +28,7 @@ public sealed class Soulfire : DemonHunterTestCard
     };
 
     public Soulfire()
-        : base(1, CardType.Attack, CardRarity.Common, TargetType.AnyEnemy)
+        : base(0, CardType.Attack, CardRarity.Common, TargetType.AnyEnemy)
     {
     }
 

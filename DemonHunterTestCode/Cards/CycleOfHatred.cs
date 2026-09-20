@@ -20,7 +20,7 @@ namespace DemonHunterTestCode.Cards;
 public sealed class CycleOfHatred : DemonHunterTestCard
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [
-        new CalculationBaseVar(3m),
+        new CalculationBaseVar(9m),
         new ExtraDamageVar(3m),
         new CalculatedDamageVar(ValueProp.Move).WithMultiplier((card, _) =>
             card.Owner.PlayerCombatState?.ExhaustPile.Cards.Count ?? 0)

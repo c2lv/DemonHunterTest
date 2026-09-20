@@ -27,8 +27,15 @@ public sealed class EldritchBeing : DemonHunterTestCard
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        List<CardModel> handCards = PileType.Hand.GetPile(base.Owner).Cards.Where((CardModel c) => c != this).ToList();
+        CardPile hand = PileType.Hand.GetPile(base.Owner);
+        List<CardModel> handCards = hand.Cards.Where((CardModel c) => c != this).ToList();
         List<CardModel> shuffled = handCards.StableShuffle(base.Owner.RunState.Rng.Shuffle);
+
+        // 실제 손패 데이터 순서를 재배치 (Outcast 등 위치 기반 판정이 이 순서를 참조함)
+        foreach (CardModel card in shuffled)
+        {
+            hand.MoveToBottomInternal(card);
+        }
 
         NPlayerHand? handUi = NCombatRoom.Instance?.Ui.Hand;
         if (handUi != null)

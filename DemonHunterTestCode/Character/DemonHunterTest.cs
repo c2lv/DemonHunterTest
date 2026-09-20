@@ -1,5 +1,6 @@
 ﻿using System.Collections.Generic;
 using BaseLib.Abstracts;
+using BaseLib.Patches.UI;
 using BaseLib.Utils.NodeFactories;
 using DemonHunterTest.DemonHunterTestCode.Potions;
 using DemonHunterTest.DemonHunterTestCode.Relics;
@@ -36,6 +37,16 @@ public sealed class DemonHunterTest : PlaceholderCharacterModel
     public override string CustomIconTexturePath => "character_icon_demonhunter.png".ImagePath();
     // 848 x 1253 png 캐릭터 선택화면 이미지
     public override string CustomCharacterSelectIconPath => "CustomCharacterSelectIcon.png".ImagePath();
+
+    // 이 캐릭터로 플레이할 때 Yummy Cookie 유물 아이콘을 커스텀 이미지로 교체
+    // images/relics/yummy_cookie_demonhunter.png (유물 목록/유물 바 아이콘)
+    // images/relics/yummy_cookie_demonhunter_outline.png (그림자/실루엣 아이콘)
+    // images/relics/big/yummy_cookie_demonhunter.png (유물 상세 팝업 큰 아이콘)
+    public override RelicIconData? CustomYummyCookie => new(
+        BigIconPath: "yummy_cookie_demonhunter.png".BigRelicImagePath(),
+        PackedIconPath: "yummy_cookie_demonhunter.png".RelicImagePath(),
+        PackedIconOutlinePath: "yummy_cookie_demonhunter_outline.png".RelicImagePath()
+    );
     // 사일런트 리소스 활용
     public override string PlaceholderID => "silent";
 

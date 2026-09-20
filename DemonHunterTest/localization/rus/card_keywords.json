@@ -1,0 +1,8 @@
+{
+  "DEMONHUNTERTEST-OUTCAST.title": "Изгой",
+  "DEMONHUNTERTEST-OUTCAST.description": "Может быть сыграна только с крайней левой или крайней правой позиции в руке.",
+  "DEMONHUNTERTEST-HIGHLANDER.title": "Горец",
+  "DEMONHUNTERTEST-HIGHLANDER.description": "Может быть сыграна только тогда, когда в колоде для взятия нет одинаковых карт.",
+  "DEMONHUNTERTEST-TAUNT.title": "Провокация",
+  "DEMONHUNTERTEST-TAUNT.description": "Если эта карта у вас в руке, её нужно сыграть раньше остальных карт."
+}

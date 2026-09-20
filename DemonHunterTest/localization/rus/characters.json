@@ -1,0 +1,17 @@
+{
+	"DEMONHUNTERTEST-DEMON_HUNTER_TEST.aromaPrinciple": "[sine][teal]...иди по следу, а затем обруби его.[/teal][/sine]",
+	"DEMONHUNTERTEST-DEMON_HUNTER_TEST.banter.alive.endTurnPing": "...",
+	"DEMONHUNTERTEST-DEMON_HUNTER_TEST.banter.dead.endTurnPing": "...",
+	"DEMONHUNTERTEST-DEMON_HUNTER_TEST.cardsModifierDescription": "Карты Demon Hunter Test теперь будут появляться в наградах и магазинах.",
+	"DEMONHUNTERTEST-DEMON_HUNTER_TEST.cardsModifierTitle": "Карты Demon Hunter Test",
+	"DEMONHUNTERTEST-DEMON_HUNTER_TEST.description": "Охотник, обученный выслеживать всё, что движется. Привносит безжалостность в каждую схватку.",
+	"DEMONHUNTERTEST-DEMON_HUNTER_TEST.eventDeathPrevention": "Ещё не время. У меня ещё есть дела.",
+	"DEMONHUNTERTEST-DEMON_HUNTER_TEST.goldMonologue": "[sine]Хорошо. На это можно купить снаряжение получше.[/sine]",
+	"DEMONHUNTERTEST-DEMON_HUNTER_TEST.possessiveAdjective": "их",
+	"DEMONHUNTERTEST-DEMON_HUNTER_TEST.pronounObject": "их",
+	"DEMONHUNTERTEST-DEMON_HUNTER_TEST.pronounPossessive": "их",
+	"DEMONHUNTERTEST-DEMON_HUNTER_TEST.pronounSubject": "они",
+	"DEMONHUNTERTEST-DEMON_HUNTER_TEST.title": "Охотник на демонов",
+	"DEMONHUNTERTEST-DEMON_HUNTER_TEST.titleObject": "Охотника на демонов",
+	"DEMONHUNTERTEST-DEMON_HUNTER_TEST.unlockText": "Сыграйте один забег с [teal]{Prerequisite}[/teal], чтобы открыть этого персонажа."
+}

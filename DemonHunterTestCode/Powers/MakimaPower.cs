@@ -62,11 +62,15 @@ public sealed class MakimaPower : DemonHunterTestPower
 
                 if (CombatManager.Instance.IsOverOrEnding || base.Owner.IsDead)
                 {
-                    // OnPlayWrapper returns early without popping its own model when combat ends or the
-                    // owner dies mid-play (e.g. this card's autoplay killed the last enemy), leaving the
-                    // card on top of the choice context's model stack. Clean it up ourselves before
-                    // returning, otherwise the engine's PopModel(this) call for this hook will fail.
-                    choiceContext.PopModel(card);
+                    // When combat ends mid-play (e.g. this card's autoplay killed the last enemy), the
+                    // engine's own OnPlayWrapper cleanup (PopModel(this)) can race with this check due to
+                    // the action pause/resume flow — sometimes it hasn't popped itself yet by this point,
+                    // sometimes it already has. Only pop here if the card is still actually on top, so we
+                    // never double-pop and trigger a stack mismatch regardless of which order wins the race.
+                    if (choiceContext.LastInvolvedModel == card)
+                    {
+                        choiceContext.PopModel(card);
+                    }
                     break;
                 }
             }

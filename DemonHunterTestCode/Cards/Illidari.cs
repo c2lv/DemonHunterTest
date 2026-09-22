@@ -21,7 +21,7 @@ namespace DemonHunterTestCode.Cards;
 public sealed class Illidari : DemonHunterTestCard
 {
 	protected override IEnumerable<DynamicVar> CanonicalVars => [
-		new DamageVar(3m, ValueProp.Move),
+		new DamageVar(6m, ValueProp.Move),
 		new PowerVar<RegenPower>(1m),
 	];
 
@@ -35,7 +35,7 @@ public sealed class Illidari : DemonHunterTestCard
     };
 
 	public Illidari()
-		: base(0, CardType.Attack, CardRarity.Token, TargetType.AnyEnemy)
+		: base(1, CardType.Attack, CardRarity.Token, TargetType.AnyEnemy)
 	{
 	}
 
@@ -63,6 +63,6 @@ public sealed class Illidari : DemonHunterTestCard
 
 	protected override void OnUpgrade()
 	{
-		base.DynamicVars.Damage.UpgradeValueBy(2m);
+		base.DynamicVars.Damage.UpgradeValueBy(3m);
 	}
 }

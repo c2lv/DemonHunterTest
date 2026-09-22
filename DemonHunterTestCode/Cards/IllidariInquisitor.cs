@@ -19,6 +19,8 @@ namespace DemonHunterTestCode.Cards;
 public class IllidariInquisitor() : DemonHunterTestCard(
     2, CardType.Attack, CardRarity.Uncommon, TargetType.AnyEnemy)
 {
+    protected override bool ShouldGlowGoldInternal => LostHpThisTurn(base.Owner.Creature);
+
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
     {
         new DamageVar(8m, ValueProp.Move),

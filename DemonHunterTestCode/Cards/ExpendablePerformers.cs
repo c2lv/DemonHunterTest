@@ -33,7 +33,7 @@ public sealed class ExpendablePerformers : DemonHunterTestCard
 		new CalculatedVar("CalculatedCards").WithMultiplier((CardModel card, Creature? _) => HAND_MAX - GetStatuses(card.Owner).Count() + 1) // +1 for the card being played
 	};
 
-	protected override IEnumerable<IHoverTip> ExtraHoverTips => new List<IHoverTip> { HoverTipFactory.FromCard<Illidari>(true) };
+	protected override IEnumerable<IHoverTip> ExtraHoverTips => new List<IHoverTip> { HoverTipFactory.FromCard<Illidari>(base.IsUpgraded) };
 
 	public ExpendablePerformers()
 		: base(1, CardType.Skill, CardRarity.Ancient, TargetType.Self)
@@ -83,6 +83,5 @@ public sealed class ExpendablePerformers : DemonHunterTestCard
 
 	protected override void OnUpgrade()
 	{
-		base.EnergyCost.UpgradeBy(-1);
 	}
 }

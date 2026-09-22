@@ -12,7 +12,7 @@ namespace DemonHunterTestCode.Cards;
 public sealed class RagingFelscreamer : DemonHunterTestCard
 {
     public RagingFelscreamer()
-        : base(2, CardType.Skill, CardRarity.Uncommon, TargetType.Self)
+        : base(1, CardType.Skill, CardRarity.Uncommon, TargetType.Self)
     {
     }
 

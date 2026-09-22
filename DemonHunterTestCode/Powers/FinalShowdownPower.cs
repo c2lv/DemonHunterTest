@@ -22,7 +22,9 @@ public sealed class FinalShowdownPower : DemonHunterTestPower
 
     public override PowerType Type => PowerType.Buff;
 
-    public override PowerStackType StackType => PowerStackType.Single;
+    public override PowerStackType StackType => PowerStackType.Counter;
+
+    public override int DisplayAmount => GetInternalData<Data>().cardsDrawnThisTurn;
 
     protected override object InitInternalData()
     {
@@ -36,6 +38,12 @@ public sealed class FinalShowdownPower : DemonHunterTestPower
             return Task.CompletedTask;
         }
 
+        // Skip the automatic start-of-turn draw; only count draws that happen afterward.
+        if (fromHandDraw)
+        {
+            return Task.CompletedTask;
+        }
+
         Data data = GetInternalData<Data>();
         if (data.triggeredThisTurn)
         {
@@ -43,6 +51,7 @@ public sealed class FinalShowdownPower : DemonHunterTestPower
         }
 
         data.cardsDrawnThisTurn++;
+        InvokeDisplayAmountChanged();
         if (data.cardsDrawnThisTurn < DrawThreshold)
         {
             return Task.CompletedTask;
@@ -69,6 +78,7 @@ public sealed class FinalShowdownPower : DemonHunterTestPower
             Data data = GetInternalData<Data>();
             data.cardsDrawnThisTurn = 0;
             data.triggeredThisTurn = false;
+            InvokeDisplayAmountChanged();
         }
 
         return Task.CompletedTask;

@@ -32,8 +32,8 @@
     "DEMONHUNTERTEST-THE_SKULL_OF_GULDAN_POWER.smartDescription": "Карты [gold]Изгой[/gold] стоят на [blue]{Amount}[/blue] меньше.",
 
     "DEMONHUNTERTEST-NETHRANDAMUS_POWER.title": "Нетрандамус",
-    "DEMONHUNTERTEST-NETHRANDAMUS_POWER.description": "В начале вашего хода сбрасывайте карту.",
-    "DEMONHUNTERTEST-NETHRANDAMUS_POWER.smartDescription": "В начале вашего хода сбрасывайте [blue]{Amount}[/blue] карт(ы).",
+    "DEMONHUNTERTEST-NETHRANDAMUS_POWER.description": "В начале вашего хода [gold]изгоняйте[/gold] карту.",
+    "DEMONHUNTERTEST-NETHRANDAMUS_POWER.smartDescription": "В начале вашего хода [gold]изгоняйте[/gold] [blue]{Amount}[/blue] карт(ы).",
 
     "DEMONHUNTERTEST-PROSECUTOR_MELTRANIX_POWER.title": "Обвинитель Мелтраникс",
     "DEMONHUNTERTEST-PROSECUTOR_MELTRANIX_POWER.description": "В начале вашего хода добавляйте случайную карту Латника в вашу руку.",

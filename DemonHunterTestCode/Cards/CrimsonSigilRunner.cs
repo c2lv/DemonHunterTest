@@ -21,7 +21,7 @@ public class CrimsonSigilRunner() : DemonHunterTestCard(
 
     protected override IEnumerable<DynamicVar> CanonicalVars => new DynamicVar[2]
     {
-        new DamageVar(8m, ValueProp.Move),
+        new DamageVar(3m, ValueProp.Move),
         new CardsVar(1)
     };
 
@@ -36,6 +36,7 @@ public class CrimsonSigilRunner() : DemonHunterTestCard(
 
     protected override void OnUpgrade()
     {
+        base.DynamicVars.Damage.UpgradeValueBy(1m);
         base.DynamicVars.Cards.UpgradeValueBy(1);
     }
 }

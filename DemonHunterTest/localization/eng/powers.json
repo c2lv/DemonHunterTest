@@ -32,8 +32,8 @@
     "DEMONHUNTERTEST-THE_SKULL_OF_GULDAN_POWER.smartDescription": "[gold]Outcast[/gold] cards cost [blue]{Amount}[/blue] less.",
 
     "DEMONHUNTERTEST-NETHRANDAMUS_POWER.title": "Nethrandamus",
-    "DEMONHUNTERTEST-NETHRANDAMUS_POWER.description": "At the start of your turn, discard a card.",
-    "DEMONHUNTERTEST-NETHRANDAMUS_POWER.smartDescription": "At the start of your turn, discard [blue]{Amount}[/blue] card(s).",
+    "DEMONHUNTERTEST-NETHRANDAMUS_POWER.description": "At the start of your turn, [gold]Exhaust[/gold] a card.",
+    "DEMONHUNTERTEST-NETHRANDAMUS_POWER.smartDescription": "At the start of your turn, [gold]Exhaust[/gold] [blue]{Amount}[/blue] card(s).",
 
     "DEMONHUNTERTEST-PROSECUTOR_MELTRANIX_POWER.title": "Prosecutor Meltranix",
     "DEMONHUNTERTEST-PROSECUTOR_MELTRANIX_POWER.description": "At the start of your turn, add a random Ironclad card to your Hand.",

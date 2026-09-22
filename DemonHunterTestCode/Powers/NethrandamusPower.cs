@@ -10,7 +10,7 @@ using MegaCrit.Sts2.Core.Models;
 namespace DemonHunterTest.DemonHunterTestCode.Powers;
 
 /// <summary>
-/// 매 턴 시작 시 카드 1장을 버립니다.
+/// 매 턴 시작 시 카드 1장을 소멸시킵니다.
 /// </summary>
 public sealed class NethrandamusPower : DemonHunterTestPower
 {
@@ -21,10 +21,10 @@ public sealed class NethrandamusPower : DemonHunterTestPower
 	public override async Task AfterPlayerTurnStart(PlayerChoiceContext choiceContext, Player player)
 	{
 		Flash();
-		CardModel? cardModel = (await CardSelectCmd.FromHandForDiscard(choiceContext, player, new CardSelectorPrefs(CardSelectorPrefs.DiscardSelectionPrompt, 1), null, this)).FirstOrDefault();
+		CardModel? cardModel = (await CardSelectCmd.FromHand(prefs: new CardSelectorPrefs(CardSelectorPrefs.ExhaustSelectionPrompt, 1), context: choiceContext, player: player, filter: null, source: this)).FirstOrDefault();
 		if (cardModel != null)
 		{
-			await CardCmd.Discard(choiceContext, cardModel);
+			await CardCmd.Exhaust(choiceContext, cardModel);
 		}
 	}
 }

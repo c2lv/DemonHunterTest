@@ -27,7 +27,8 @@ public sealed class CycleOfHatred : DemonHunterTestCard
     ];
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips => [
-        HoverTipFactory.FromKeyword(DHKeyWords.Outcast)
+        HoverTipFactory.FromKeyword(DHKeyWords.Outcast),
+        HoverTipFactory.FromKeyword(CardKeyword.Exhaust)
     ];
 
     public CycleOfHatred()

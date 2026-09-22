@@ -46,6 +46,6 @@ public sealed class CoordinatedStrike : DemonHunterTestCard
 
 	protected override void OnUpgrade()
 	{
-		base.EnergyCost.UpgradeBy(-1);
+		base.DynamicVars.Damage.UpgradeValueBy(3m);
 	}
 }

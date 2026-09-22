@@ -6,6 +6,7 @@ using DemonHunterTest.DemonHunterTestCode.Powers;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 
 namespace DemonHunterTestCode.Cards;
@@ -14,6 +15,10 @@ namespace DemonHunterTestCode.Cards;
 public sealed class Nethrandamus : DemonHunterTestCard
 {
 	protected override IEnumerable<DynamicVar> CanonicalVars => [];
+
+	protected override IEnumerable<IHoverTip> ExtraHoverTips => [
+		HoverTipFactory.FromKeyword(CardKeyword.Exhaust)
+	];
 
 	public Nethrandamus()
 		: base(1, CardType.Power, CardRarity.Uncommon, TargetType.Self)

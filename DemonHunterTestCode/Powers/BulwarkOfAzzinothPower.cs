@@ -21,13 +21,16 @@ public sealed class BulwarkOfAzzinothPower : DemonHunterTestPower
 
     public override PowerType Type => PowerType.Buff;
 
-    public override PowerStackType StackType => PowerStackType.None;
+    public override PowerStackType StackType => PowerStackType.Counter;
+
+    public override int DisplayAmount => _damageTakenThisTurn;
 
     public override Task AfterPlayerTurnStart(PlayerChoiceContext choiceContext, Player player)
     {
         if (player == base.Owner.Player)
         {
             _damageTakenThisTurn = 0;
+            InvokeDisplayAmountChanged();
         }
         return Task.CompletedTask;
     }
@@ -37,6 +40,7 @@ public sealed class BulwarkOfAzzinothPower : DemonHunterTestPower
         if (target == base.Owner && result.UnblockedDamage > 0)
         {
             _damageTakenThisTurn += result.UnblockedDamage;
+            InvokeDisplayAmountChanged();
         }
         return Task.CompletedTask;
     }

@@ -18,7 +18,7 @@ namespace DemonHunterTestCode.Cards;
 public sealed class CariaFelsoul : DemonHunterTestCard
 {
     public CariaFelsoul()
-        : base(2, CardType.Skill, CardRarity.Rare, TargetType.Self)
+        : base(3, CardType.Skill, CardRarity.Rare, TargetType.Self)
     {
     }
 

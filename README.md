@@ -24,7 +24,7 @@ Play strategically as a character that grows stronger alongside enemies as turns
 1. Open the local folder where StS2 is installed (Windows default path: `C:\Program Files (x86)\Steam\steamapps\common\Slay the Spire 2`), and create a mods/ folder if it doesn't exist.
 2. **(Required)** Download [BaseLib](https://github.com/Alchyr/BaseLib-StS2/releases) and extract it to the mods/ folder. (MOD files typically contain .dll, .json, and .pck files.)
 3. Download [DemonHunterMOD](https://github.com/c2lv/DemonHunterTest/releases) and extract it to the mods/ folder.
-4. **(Optional)** By default, save files with the MOD applied are stored separately from those without. It is recommended to also extract [UnifiedSavePath](https://www.nexusmods.com/slaythespire2/mods/6) to the mods/ folder to unify these save paths.
+4. **(Optional)** By default, save files with the MOD applied are stored separately from those without. [UnifiedSavePath](https://www.nexusmods.com/slaythespire2/mods/6) unifies these save paths, but it currently fails to initialize on StS2 v0.111.1, so it is not recommended until it is updated.
 
 ## In-Game Screenshots
 ![character_choice](res/screenshot_8.png)

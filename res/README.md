@@ -23,7 +23,7 @@
 1. StS2 게임이 있는 로컬 폴더(윈도우 기본 경로: `C:\Program Files (x86)\Steam\steamapps\common\Slay the Spire 2`)를 열고, mods/ 폴더가 없다면 생성합니다.
 2. **(필수)** [BaseLib](https://github.com/Alchyr/BaseLib-StS2/releases)를 다운로드하고 mods/ 폴더에 압축 해제하세요. (일반적으로 MOD 파일에는 .dll, .json, .pck 파일이 들어있습니다.)
 3. [DemonHunterMOD](https://github.com/c2lv/DemonHunterTest/releases)를 다운로드하고 mods/ 폴더에 압축 해제하세요.
-4. **(선택)** 기본적으로 MOD가 적용된 세이브 파일은 그렇지 않은 파일과 별도로 저장됩니다. 이를 통합해주는 [UnifiedSavePath](https://www.nexusmods.com/slaythespire2/mods/6)도 mods/ 폴더에 압축 해제하여 사용하기를 권장합니다.
+4. **(선택)** 기본적으로 MOD가 적용된 세이브 파일은 그렇지 않은 파일과 별도로 저장됩니다. 이를 통합해주는 [UnifiedSavePath](https://www.nexusmods.com/slaythespire2/mods/6)가 있지만, 현재 StS2 v0.111.1에서는 초기화 오류가 발생하므로 업데이트 전까지는 사용을 권장하지 않습니다.
 
 ## 인게임 스크린샷
 ![character_choice](screenshot_8.png)

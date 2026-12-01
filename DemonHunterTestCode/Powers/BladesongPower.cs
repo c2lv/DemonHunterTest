@@ -45,6 +45,7 @@ public sealed class BladesongPower : DemonHunterTestPower
                 base.Amount,
                 ValueProp.Unpowered,
                 base.Owner,
+                null,
                 null
             );
         }

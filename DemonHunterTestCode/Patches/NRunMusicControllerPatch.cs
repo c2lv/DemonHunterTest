@@ -38,7 +38,8 @@ public static class NRunMusicControllerPatch
 
             if (ResourceLoader.Exists(normalized, "") || normalized.StartsWith(MainFile.ResPath))
             {
-                __instance.Call("_stopMusic");
+                // Stop the base FMOD music through the audio proxy; NRunMusicController has no Godot method named "_stopMusic".
+                _proxyRef(__instance)?.Call("stop_music");
 
                 if (_players.TryGetValue(__instance, out var existing) && existing != null)
                 {
@@ -67,6 +68,13 @@ public static class NRunMusicControllerPatch
                 player.Play();
                 _players[__instance] = player;
 
+                return false;
+            }
+
+            // Encounter FMOD BGM (e.g. boss CustomBgm) must not start on top of active mod BGM.
+            if (BgmController.IsOverrideActive)
+            {
+                MainFile.Logger.Info($"[NRunMusicControllerPatch] Skipping FMOD custom music while mod BGM is active: {customMusic}");
                 return false;
             }
         }
@@ -117,6 +125,22 @@ public static class NRunMusicControllerPatch
         }
 
         return true;
+    }
+
+    // Boss monsters drive their FMOD music via parameters (e.g. Vantom, Queen, Kin).
+    // While mod BGM is active the FMOD music event is stopped, so skip these to avoid "missing music track" errors.
+    [HarmonyPatch(nameof(NRunMusicController.UpdateMusicParameter))]
+    [HarmonyPrefix]
+    public static bool UpdateMusicParameter_Prefix()
+    {
+        return !DemonHunterTest.DemonHunterTestCode.Audio.BgmController.IsOverrideActive;
+    }
+
+    [HarmonyPatch(nameof(NRunMusicController.UpdateCustomTrack))]
+    [HarmonyPrefix]
+    public static bool UpdateCustomTrack_Prefix()
+    {
+        return !DemonHunterTest.DemonHunterTestCode.Audio.BgmController.IsOverrideActive;
     }
 
     [HarmonyPatch("UpdateMusic")]

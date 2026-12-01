@@ -33,7 +33,7 @@ public sealed class SchoolSpirits : DemonHunterTestCard
 		{
 			return;
 		}
-		await CreatureCmd.Damage(choiceContext, base.CombatState.HittableEnemies, base.DynamicVars.Damage, base.Owner.Creature, this);
+		await CreatureCmd.Damage(choiceContext, base.CombatState.HittableEnemies, base.DynamicVars.Damage, base.Owner.Creature, this, cardPlay);
 		var generated = SoulFragment.Create(base.Owner, 1, base.CombatState);
 		var results = await CardPileCmd.AddGeneratedCardsToCombat(generated, PileType.Draw, base.Owner, CardPilePosition.Random);
 		CardCmd.PreviewCardPileAdd(results);

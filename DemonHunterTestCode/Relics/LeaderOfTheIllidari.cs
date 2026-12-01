@@ -27,7 +27,7 @@ public sealed class LeaderOfTheIllidari : DemonHunterTestRelic
         new DynamicVar(_extraDamageKey, 3m)
     };
 
-    public override decimal ModifyDamageAdditive(Creature? target, decimal amount, ValueProp props, Creature? dealer, CardModel? cardSource)
+    public override decimal ModifyDamageAdditive(Creature? target, decimal amount, ValueProp props, Creature? dealer, CardModel? cardSource, CardPlay? cardPlay)
     {
         if (cardSource == null)
         {

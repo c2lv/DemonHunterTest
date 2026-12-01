@@ -24,6 +24,7 @@ public sealed class OutcastTriggerPower : DemonHunterTestPower
 				base.Amount,
 				ValueProp.Unpowered,
 				base.Owner,
+				null,
 				null
 			);
 		}

@@ -52,10 +52,10 @@ public sealed class KurtrusAshfallen : DemonHunterTestCard
 		{
 			return;
 		}
-		await DamageCmd.Attack(base.DynamicVars.Damage.BaseValue).FromCard(this).Targeting(enemies.First())
+		await DamageCmd.Attack(base.DynamicVars.Damage.BaseValue).FromCard(this, cardPlay).Targeting(enemies.First())
 			.WithHitFx("vfx/vfx_attack_blunt")
 			.Execute(choiceContext);
-		await DamageCmd.Attack(base.DynamicVars.Damage.BaseValue).FromCard(this).Targeting(enemies.Last())
+		await DamageCmd.Attack(base.DynamicVars.Damage.BaseValue).FromCard(this, cardPlay).Targeting(enemies.Last())
 			.WithHitFx("vfx/vfx_attack_blunt")
 			.Execute(choiceContext);
 	}

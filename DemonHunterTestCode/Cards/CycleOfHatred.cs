@@ -40,7 +40,7 @@ public sealed class CycleOfHatred : DemonHunterTestCard
     {
         ArgumentNullException.ThrowIfNull(base.CombatState);
         await DamageCmd.Attack(base.DynamicVars.CalculatedDamage)
-            .FromCard(this)
+            .FromCard(this, cardPlay)
             .TargetingAllOpponents(base.CombatState)
             .WithHitFx("vfx/vfx_attack_slash")
             .Execute(choiceContext);

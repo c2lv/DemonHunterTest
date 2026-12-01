@@ -36,7 +36,7 @@ public sealed class EyeBeamDH : DemonHunterTestCard
         ArgumentNullException.ThrowIfNull(cardPlay.Target, "cardPlay.Target");
         var target = cardPlay.Target;
         decimal startingHp = target.CurrentHp;
-        await DamageCmd.Attack(base.DynamicVars.Damage.BaseValue).FromCard(this).Targeting(target)
+        await DamageCmd.Attack(base.DynamicVars.Damage.BaseValue).FromCard(this, cardPlay).Targeting(target)
 			.WithHitFx("vfx/vfx_attack_blunt", null, "blunt_attack.mp3")
 			.Execute(choiceContext);
         decimal actualDamage = Math.Max(0m, startingHp - target.CurrentHp);

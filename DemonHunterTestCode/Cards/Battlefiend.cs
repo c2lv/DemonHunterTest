@@ -39,7 +39,7 @@ public sealed class Battlefiend : DemonHunterTestCard
         ICombatState? combatState = base.CombatState;
         ArgumentNullException.ThrowIfNull(combatState);
         // Deal damage
-        await DamageCmd.Attack(base.DynamicVars.Damage.BaseValue).FromCard(this).Targeting(cardPlay.Target)
+        await DamageCmd.Attack(base.DynamicVars.Damage.BaseValue).FromCard(this, cardPlay).Targeting(cardPlay.Target)
             .WithHitFx("vfx/vfx_attack_slash")
             .Execute(choiceContext);
 

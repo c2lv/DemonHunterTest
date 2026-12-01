@@ -40,7 +40,7 @@ public sealed class ShadowlightScholar : DemonHunterTestCard
 		{
 			await CardCmd.Exhaust(choiceContext, soulFragment);
 		}
-		await DamageCmd.Attack(base.DynamicVars.Damage.BaseValue).FromCard(this).Targeting(cardPlay.Target)
+		await DamageCmd.Attack(base.DynamicVars.Damage.BaseValue).FromCard(this, cardPlay).Targeting(cardPlay.Target)
 			.WithHitFx("vfx/vfx_attack_slash")
 			.Execute(choiceContext);
 	}

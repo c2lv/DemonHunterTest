@@ -32,6 +32,6 @@ public sealed class BloodFiendPower : DemonHunterTestPower
             await CardCmd.AutoPlay(choiceContext, rupture, player.Creature, AutoPlayType.Default, skipXCapture: true);
         }
 
-        await CreatureCmd.Damage(choiceContext, base.Owner, 4m, ValueProp.Unblockable | ValueProp.Unpowered, base.Owner, null);
+        await CreatureCmd.Damage(choiceContext, base.Owner, 4m, ValueProp.Unblockable | ValueProp.Unpowered, base.Owner, null, null);
     }
 }

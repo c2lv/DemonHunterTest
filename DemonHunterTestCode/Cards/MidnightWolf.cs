@@ -42,7 +42,7 @@ public sealed class MidnightWolf : DemonHunterTestCard
         ArgumentNullException.ThrowIfNull(tempCombatState);
         CombatState combatState = (CombatState)tempCombatState;
 
-        await DamageCmd.Attack(base.DynamicVars.CalculatedDamage).FromCard(this).Targeting(cardPlay.Target)
+        await DamageCmd.Attack(base.DynamicVars.CalculatedDamage).FromCard(this, cardPlay).Targeting(cardPlay.Target)
             .WithHitFx("vfx/vfx_attack_slash")
             .Execute(choiceContext);
 

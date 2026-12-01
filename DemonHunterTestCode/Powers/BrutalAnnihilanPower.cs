@@ -34,6 +34,6 @@ public sealed class BrutalAnnihilanPower : DemonHunterTestPower
         }
 
         Flash();
-        await CreatureCmd.Damage(new ThrowingPlayerChoiceContext(), target, -delta, ValueProp.Unblockable | ValueProp.Unpowered, base.Owner, null);
+        await CreatureCmd.Damage(new ThrowingPlayerChoiceContext(), target, -delta, ValueProp.Unblockable | ValueProp.Unpowered, base.Owner, null, null);
     }
 }

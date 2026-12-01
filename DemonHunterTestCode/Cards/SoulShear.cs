@@ -33,7 +33,7 @@ public sealed class SoulShear : DemonHunterTestCard
 	{
 		ArgumentNullException.ThrowIfNull(cardPlay.Target, "cardPlay.Target");
 		ArgumentNullException.ThrowIfNull(base.CombatState, "base.CombatState");
-		await DamageCmd.Attack(base.DynamicVars.Damage.BaseValue).FromCard(this).Targeting(cardPlay.Target)
+		await DamageCmd.Attack(base.DynamicVars.Damage.BaseValue).FromCard(this, cardPlay).Targeting(cardPlay.Target)
 			.WithHitFx("vfx/vfx_attack_slash")
 			.Execute(choiceContext);
 		IEnumerable<SoulFragment> enumerable = SoulFragment.Create(base.Owner, base.DynamicVars.Cards.IntValue, base.CombatState);
